@@ -1,0 +1,24 @@
+{
+  "info": {
+    "name": "Rest Test API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Employee",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Alice\",\n  \"role\": \"Engineer\",\n  \"email\": \"alice@example.com\"\n}"
+        },
+        "url": {"raw": "http://localhost:8080/api/employees", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api","employees"]}
+      }
+    },
+    {
+      "name": "List Employees",
+      "request": {"method": "GET", "url": {"raw": "http://localhost:8080/api/employees", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api","employees"]}}
+    }
+  ]
+}
